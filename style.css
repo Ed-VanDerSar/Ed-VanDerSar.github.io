@@ -126,3 +126,85 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+/* CV Page Navigation */
+.back-nav {
+  margin-bottom: 2rem;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.85rem;
+}
+
+/* CV Header with Portrait */
+.cv-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cv-photo {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  box-shadow: 3px 3px 0 var(--border);
+  filter: grayscale(20%);
+  transition: filter 0.2s ease;
+  flex-shrink: 0;
+}
+
+.cv-photo:hover {
+  filter: grayscale(0%);
+}
+
+/* CV Sections & Lists */
+.cv-section {
+  margin: 2.25rem 0;
+}
+
+.cv-section h2 {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin: 0 0 1.25rem;
+}
+
+.cv-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cv-item {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.cv-date {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.85rem;
+  color: var(--muted);
+  padding-top: 0.15rem;
+}
+
+.cv-details p {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* Stack header and dates on small screens */
+@media (max-width: 540px) {
+  .cv-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cv-item {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
