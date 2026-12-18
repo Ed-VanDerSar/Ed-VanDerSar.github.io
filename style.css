@@ -1,0 +1,128 @@
+:root {
+  --bg: #f6f4ef;
+  --ink: #1c1c1c;
+  --muted: #5a5854;
+  --accent: #1a4b8c;
+  --border: #1c1c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 3rem 1.5rem;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+  font-weight: normal;
+  letter-spacing: -0.02em;
+}
+
+.subtitle,
+figcaption,
+footer,
+.retro-btn {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+/* Two-photo grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  border: 1px solid var(--border);
+  filter: grayscale(20%);
+  transition: filter 0.2s ease;
+}
+
+figure img:hover {
+  filter: grayscale(0%);
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* Tactile retro button */
+.actions {
+  margin: 2.5rem 0;
+}
+
+.retro-btn {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background-color: var(--bg);
+  text-decoration: none;
+  border: 1.5px solid var(--border);
+  box-shadow: 3px 3px 0 var(--border);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.retro-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--border);
+}
+
+.retro-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--border);
+}
+
+footer {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* Stack photos on small screens */
+@media (max-width: 540px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
