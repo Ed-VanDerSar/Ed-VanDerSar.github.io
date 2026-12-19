@@ -70,7 +70,6 @@ figure {
 
 figure img {
   width: 100%;
-  aspect-ratio: 4 / 3;
   object-fit: cover;
   display: block;
   border: 1px solid var(--border);
@@ -134,22 +133,21 @@ footer {
   font-size: 0.85rem;
 }
 
-/* CV Header with Portrait */
+/* CV Header: Photo stacked above Title */
 .cv-header {
   display: flex;
-  align-items: center;
-  gap: 1.5rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
 }
 
 .cv-photo {
-  width: 110px;
-  height: 110px;
+  width: 280px;   /* Adjust width to taste */
+  height: 'auto'; 
   object-fit: cover;
   border: 1px solid var(--border);
-  box-shadow: 3px 3px 0 var(--border);
   filter: grayscale(20%);
   transition: filter 0.2s ease;
-  flex-shrink: 0;
 }
 
 .cv-photo:hover {
