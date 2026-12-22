@@ -132,11 +132,11 @@ footer {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1.25rem;
+  gap: 1.50rem;
 }
 
 .cv-photo {
-  width: 300px;   /* Adjust width to taste */
+  width: 400px;  
   height: auto; 
   object-fit: cover;
   border: 1px solid var(--border);
